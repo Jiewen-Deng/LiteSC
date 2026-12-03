@@ -35,3 +35,15 @@ Emerging edge-intelligence applications, such as virtual/augmented reality and t
    ```bash
    python main_N2UQ.py
    ```
+
+## Bibtex
+```bitex
+@ARTICLE{Deng2026LiteSC,
+  author={Deng, Jiewen and Zhao, Haitao and Li, Nan and Zhou, Li and Zhang, Yichi and Zhang, Yuyuan and Wei, Jibo},
+  journal={IEEE Transactions on Mobile Computing}, 
+  title={LiteSC: A Lightweight Semantic Communication System with Hessian-Aware Pruning and Nonuniform-to-Uniform Quantization}, 
+  year={2026},
+  volume={Early Access},
+  pages={1-15},
+  doi={10.1109/TMC.2026.3745429}}
+```
