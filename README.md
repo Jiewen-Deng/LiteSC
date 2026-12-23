@@ -38,12 +38,13 @@ Emerging edge-intelligence applications, such as virtual/augmented reality and t
 
 ## Bibtex
 ```bitex
-@ARTICLE{Deng2026LiteSC,
-  author={Deng, Jiewen and Zhao, Haitao and Li, Nan and Zhou, Li and Zhang, Yichi and Zhang, Yuyuan and Wei, Jibo},
-  journal={IEEE Transactions on Mobile Computing}, 
-  title={LiteSC: A Lightweight Semantic Communication System with Hessian-Aware Pruning and Nonuniform-to-Uniform Quantization}, 
-  year={2026},
-  volume={Early Access},
-  pages={1-15},
-  doi={10.1109/TMC.2026.3745429}}
+@article{Deng2027LiteSC,
+	title={{LiteSC}: A Lightweight Semantic Communication System with Hessian-Aware Pruning and Nonuniform-to-Uniform Quantization},
+	author={Deng,Jiewen and Zhao,Haitao and Li,Nan and Zhou,Li and Zhang,Yichi and Zhang,Yuyuan and Wei,Jibo},
+	journal={IEEE Transactions on Mobile Computing},
+	year={2027},
+	volume={26},
+	number={1},
+	pages={1953-1967},
+	doi={10.1109/TMC.2026.3745429}}
 ```
